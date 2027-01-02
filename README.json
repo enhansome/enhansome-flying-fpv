@@ -21,7 +21,7 @@
                 "open_issues": 25,
                 "owner": "tbs-trappy",
                 "repo": "source_one",
-                "stars": 665,
+                "stars": 668,
                 "topics": [
                   "carbon-fiber",
                   "drone",
@@ -50,7 +50,7 @@
                 "open_issues": 0,
                 "owner": "WE-are-FPV",
                 "repo": "JeNo-5.1",
-                "stars": 80,
+                "stars": 81,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -71,7 +71,7 @@
                 "open_issues": 1,
                 "owner": "ps915",
                 "repo": "source_x",
-                "stars": 49,
+                "stars": 51,
                 "topics": [
                   "drone",
                   "drones",
@@ -99,7 +99,7 @@
                 "open_issues": 1,
                 "owner": "ps915",
                 "repo": "source_podracer",
-                "stars": 42,
+                "stars": 43,
                 "topics": [
                   "drones",
                   "first-person-view",
@@ -135,7 +135,7 @@
                 "open_issues": 17,
                 "owner": "StephenCarlson",
                 "repo": "MiniHawk-VTOL",
-                "stars": 336,
+                "stars": 343,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -167,7 +167,7 @@
             "open_issues": 410,
             "owner": "bitdump",
             "repo": "BLHeli",
-            "stars": 2242,
+            "stars": 2256,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -184,11 +184,11 @@
             "id": 674842112,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T16:14:21Z",
-            "open_issues": 131,
+            "last_commit": "2026-12-28T17:38:35Z",
+            "open_issues": 137,
             "owner": "am32-firmware",
             "repo": "AM32",
-            "stars": 1047,
+            "stars": 1096,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -209,7 +209,7 @@
             "open_issues": 23,
             "owner": "mathiasvr",
             "repo": "bluejay",
-            "stars": 564,
+            "stars": 567,
             "topics": [
               "bldc",
               "blheli",
@@ -235,11 +235,11 @@
             "id": 344924352,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T15:03:03Z",
-            "open_issues": 26,
+            "last_commit": "2026-12-23T15:32:40Z",
+            "open_issues": 28,
             "owner": "stylesuxx",
             "repo": "esc-configurator",
-            "stars": 241,
+            "stars": 246,
             "topics": [
               "am32",
               "blheli",
@@ -269,7 +269,7 @@
             "open_issues": 2,
             "owner": "davidmolony",
             "repo": "MESC_FOC_ESC",
-            "stars": 60,
+            "stars": 61,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -292,11 +292,11 @@
             "id": 37060852,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T06:11:40Z",
-            "open_issues": 223,
+            "last_commit": "2027-01-02T00:36:50Z",
+            "open_issues": 261,
             "owner": "betaflight",
             "repo": "betaflight",
-            "stars": 11858,
+            "stars": 12007,
             "topics": [
               "betaflight",
               "cleanflight",
@@ -322,7 +322,7 @@
             "open_issues": 3,
             "owner": "cleanflight",
             "repo": "cleanflight",
-            "stars": 2736,
+            "stars": 2737,
             "topics": [
               "betaflight",
               "cleanflight",
@@ -346,11 +346,11 @@
             "id": 1068018,
             "language": "C",
             "license": "GPL-2.0",
-            "last_commit": "2026-12-02T17:50:56Z",
-            "open_issues": 67,
+            "last_commit": "2026-12-31T01:17:20Z",
+            "open_issues": 86,
             "owner": "paparazzi",
             "repo": "paparazzi",
-            "stars": 1727,
+            "stars": 1733,
             "topics": [
               "autopilot",
               "drones",
@@ -379,7 +379,7 @@
             "open_issues": 5,
             "owner": "nickrehm",
             "repo": "dRehmFlight",
-            "stars": 1482,
+            "stars": 1493,
             "topics": [
               "airplane",
               "arduino",
@@ -398,6 +398,45 @@
               "stabilization",
               "teensy",
               "teensyduino",
+              "vtol"
+            ]
+          },
+          "first_seen": "2026-08-28T06:56:08.245Z"
+        },
+        {
+          "node_type": "item",
+          "title": "madflight",
+          "description": "For Arduino based target boards, different sensors supported, 2024",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Flight Controller for ESP32 / Raspberry Pico / STM32",
+            "homepage": "https://madflight.com",
+            "id": 427408681,
+            "language": "C",
+            "license": "MIT",
+            "last_commit": "2026-11-19T23:07:04Z",
+            "open_issues": 1,
+            "owner": "qqqlab",
+            "repo": "madflight",
+            "stars": 537,
+            "topics": [
+              "airplane",
+              "ardupilot",
+              "autopilot",
+              "betaflight",
+              "drone",
+              "drones",
+              "esp32",
+              "flight-controller",
+              "fpv",
+              "mavlink",
+              "multicopter",
+              "quadcopter",
+              "rp2040",
+              "rp2350",
+              "stm32",
+              "uav",
               "vtol"
             ]
           },
@@ -426,45 +465,6 @@
         },
         {
           "node_type": "item",
-          "title": "madflight",
-          "description": "For Arduino based target boards, different sensors supported, 2024",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Flight Controller for ESP32 / Raspberry Pico / STM32",
-            "homepage": "https://madflight.com",
-            "id": 427408681,
-            "language": "C",
-            "license": "MIT",
-            "last_commit": "2026-11-19T23:07:04Z",
-            "open_issues": 1,
-            "owner": "qqqlab",
-            "repo": "madflight",
-            "stars": 525,
-            "topics": [
-              "airplane",
-              "ardupilot",
-              "autopilot",
-              "betaflight",
-              "drone",
-              "drones",
-              "esp32",
-              "flight-controller",
-              "fpv",
-              "mavlink",
-              "multicopter",
-              "quadcopter",
-              "rp2040",
-              "rp2350",
-              "stm32",
-              "uav",
-              "vtol"
-            ]
-          },
-          "first_seen": "2026-08-28T06:56:08.245Z"
-        },
-        {
-          "node_type": "item",
           "title": "EmuFlight",
           "description": "Focus on modern algorithms.",
           "children": [],
@@ -475,11 +475,11 @@
             "id": 197006581,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T17:48:38Z",
-            "open_issues": 96,
+            "last_commit": "2027-01-02T02:50:08Z",
+            "open_issues": 122,
             "owner": "emuflight",
             "repo": "EmuFlight",
-            "stars": 504,
+            "stars": 507,
             "topics": [
               "emuflight",
               "emuflight-configurator",
@@ -513,7 +513,7 @@
             "open_issues": 18,
             "owner": "librepilot",
             "repo": "LibrePilot",
-            "stars": 360,
+            "stars": 359,
             "topics": [
               "drones",
               "fpv",
@@ -572,11 +572,11 @@
             "id": 198504140,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-29T13:27:24Z",
+            "last_commit": "2026-12-31T09:46:39Z",
             "open_issues": 13,
             "owner": "BossHobby",
             "repo": "QUICKSILVER",
-            "stars": 228,
+            "stars": 231,
             "topics": [
               "at32",
               "drone",
@@ -603,10 +603,10 @@
             "language": "HTML",
             "license": null,
             "last_commit": "2026-11-03T02:50:54Z",
-            "open_issues": 5,
+            "open_issues": 10,
             "owner": "proficnc",
             "repo": "The-Cube",
-            "stars": 168,
+            "stars": 171,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -627,7 +627,7 @@
             "open_issues": 1,
             "owner": "SparkyVT",
             "repo": "HPR-Rocket-Flight-Computer",
-            "stars": 159,
+            "stars": 161,
             "topics": [
               "data-logging",
               "gnss",
@@ -655,7 +655,7 @@
             "open_issues": 17,
             "owner": "rotorflight",
             "repo": "rotorflight",
-            "stars": 77,
+            "stars": 78,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -678,11 +678,11 @@
             "id": 364871330,
             "language": "C",
             "license": "GPL-2.0",
-            "last_commit": "2026-12-02T17:05:21Z",
-            "open_issues": 809,
+            "last_commit": "2027-01-02T03:06:24Z",
+            "open_issues": 882,
             "owner": "EdgeTX",
             "repo": "edgetx",
-            "stars": 2500,
+            "stars": 2569,
             "topics": [
               "fpv-racing",
               "hacktoberfest",
@@ -704,11 +704,11 @@
             "id": 14794708,
             "language": "C++",
             "license": "GPL-2.0",
-            "last_commit": "2026-07-23T21:10:23Z",
+            "last_commit": "2026-12-04T08:56:58Z",
             "open_issues": 295,
             "owner": "opentx",
             "repo": "opentx",
-            "stars": 2190,
+            "stars": 2196,
             "topics": [
               "firmware",
               "transmitter"
@@ -732,7 +732,7 @@
             "open_issues": 4,
             "owner": "kkbin505",
             "repo": "Arduino-Transmitter-for-ELRS",
-            "stars": 395,
+            "stars": 399,
             "topics": [
               "arduino"
             ]
@@ -752,10 +752,10 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2023-10-12T07:30:05Z",
-            "open_issues": 20,
+            "open_issues": 21,
             "owner": "kaack",
             "repo": "elrs-joystick-control",
-            "stars": 330,
+            "stars": 336,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -776,7 +776,7 @@
             "open_issues": 20,
             "owner": "tbs-fpv",
             "repo": "freedomtx",
-            "stars": 70,
+            "stars": 71,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -793,7 +793,7 @@
             "id": 343866929,
             "language": "HTML",
             "license": null,
-            "last_commit": "2026-11-25T09:11:27Z",
+            "last_commit": "2026-12-23T14:14:43Z",
             "open_issues": 0,
             "owner": "Ingwie",
             "repo": "OpenAVRc_Hw",
@@ -996,11 +996,11 @@
                     "id": 151064439,
                     "language": "C",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-12-02T18:12:45Z",
-                    "open_issues": 83,
+                    "last_commit": "2026-12-27T18:34:11Z",
+                    "open_issues": 77,
                     "owner": "ExpressLRS",
                     "repo": "ExpressLRS",
-                    "stars": 5527,
+                    "stars": 5652,
                     "topics": [
                       "drone",
                       "esp32",
@@ -1025,11 +1025,11 @@
                 "id": 151064439,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T18:12:45Z",
-                "open_issues": 83,
+                "last_commit": "2026-12-27T18:34:11Z",
+                "open_issues": 77,
                 "owner": "ExpressLRS",
                 "repo": "ExpressLRS",
-                "stars": 5527,
+                "stars": 5652,
                 "topics": [
                   "drone",
                   "esp32",
@@ -1058,11 +1058,11 @@
                 "id": 48688694,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T13:52:04Z",
-                "open_issues": 124,
+                "last_commit": "2026-12-23T17:01:49Z",
+                "open_issues": 132,
                 "owner": "pascallanger",
                 "repo": "DIY-Multiprotocol-TX-Module",
-                "stars": 1919,
+                "stars": 1938,
                 "topics": [
                   "module",
                   "multi",
@@ -1084,11 +1084,11 @@
                 "id": 437472240,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T07:52:45Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-20T07:46:36Z",
+                "open_issues": 18,
                 "owner": "olliw42",
                 "repo": "mLRS",
-                "stars": 640,
+                "stars": 648,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -1167,11 +1167,11 @@
             "id": 161053237,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-30T21:04:47Z",
-            "open_issues": 7,
+            "last_commit": "2027-01-02T02:21:43Z",
+            "open_issues": 8,
             "owner": "OpenHD",
             "repo": "OpenHD",
-            "stars": 2711,
+            "stars": 2771,
             "topics": [
               "fpv",
               "long-range",
@@ -1200,11 +1200,11 @@
             "id": 78682352,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-16T11:51:21Z",
+            "last_commit": "2026-12-30T12:30:56Z",
             "open_issues": 23,
             "owner": "svpcom",
             "repo": "wfb-ng",
-            "stars": 1587,
+            "stars": 1612,
             "topics": [
               "camera",
               "fpv",
@@ -1236,7 +1236,7 @@
             "open_issues": 16,
             "owner": "DroneBridge",
             "repo": "DroneBridge",
-            "stars": 962,
+            "stars": 965,
             "topics": [
               "aerial-imagery",
               "ardupilot",
@@ -1278,7 +1278,7 @@
             "open_issues": 60,
             "owner": "rodizio1",
             "repo": "EZ-WifiBroadcast",
-            "stars": 906,
+            "stars": 907,
             "topics": [
               "aerial-imagery",
               "downlink",
@@ -1309,7 +1309,7 @@
             "open_issues": 20,
             "owner": "OpenVTx",
             "repo": "OpenVTx",
-            "stars": 502,
+            "stars": 507,
             "topics": [
               "hacktoberfest"
             ]
@@ -1332,7 +1332,7 @@
             "open_issues": 37,
             "owner": "fpv-wtf",
             "repo": "wtfos",
-            "stars": 340,
+            "stars": 346,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -1349,11 +1349,11 @@
             "id": 677868062,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-12-02T13:42:09Z",
+            "last_commit": "2026-12-30T15:37:34Z",
             "open_issues": 8,
             "owner": "RomanLut",
             "repo": "hx-esp32-cam-fpv",
-            "stars": 257,
+            "stars": 270,
             "topics": [
               "esp32",
               "esp32cam",
@@ -1467,11 +1467,11 @@
             "id": 427166323,
             "language": "Rust",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T17:33:47Z",
-            "open_issues": 108,
+            "last_commit": "2027-01-01T14:58:50Z",
+            "open_issues": 104,
             "owner": "gyroflow",
             "repo": "gyroflow",
-            "stars": 9797,
+            "stars": 9924,
             "topics": [
               "fpv",
               "gopro",
@@ -1501,11 +1501,11 @@
             "id": 9753283,
             "language": "C++",
             "license": null,
-            "last_commit": "2026-11-29T21:02:58Z",
-            "open_issues": 587,
+            "last_commit": "2027-01-01T14:48:56Z",
+            "open_issues": 579,
             "owner": "opentrack",
             "repo": "opentrack",
-            "stars": 5333,
+            "stars": 5410,
             "topics": [
               "c-plus-plus",
               "c-plus-plus-17",
@@ -1556,7 +1556,7 @@
             "open_issues": 57,
             "owner": "headtracker",
             "repo": "HeadTracker",
-            "stars": 471,
+            "stars": 475,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -1577,7 +1577,7 @@
             "open_issues": 0,
             "owner": "bluegreen-labs",
             "repo": "TetraPi",
-            "stars": 47,
+            "stars": 48,
             "topics": [
               "3d-printing",
               "hardware",
@@ -1676,7 +1676,7 @@
                 "open_issues": 43,
                 "owner": "sheaivey",
                 "repo": "rx5808-pro-diversity",
-                "stars": 762,
+                "stars": 771,
                 "topics": [
                   "arduino",
                   "diversity",
@@ -1704,7 +1704,7 @@
             "open_issues": 5,
             "owner": "JyeSmith",
             "repo": "FENIX-rx5808-pro-diversity",
-            "stars": 112,
+            "stars": 113,
             "topics": [
               "diversity",
               "esp32",
@@ -1772,11 +1772,11 @@
             "id": 69296454,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-07-27T10:57:50Z",
-            "open_issues": 41,
+            "last_commit": "2026-12-22T11:03:43Z",
+            "open_issues": 2,
             "owner": "raul-ortega",
             "repo": "u360gts",
-            "stars": 279,
+            "stars": 281,
             "topics": [
               "360",
               "antenna",
@@ -1804,7 +1804,7 @@
             "open_issues": 1,
             "owner": "zs6buj",
             "repo": "AntTracker",
-            "stars": 195,
+            "stars": 196,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -1891,11 +1891,11 @@
             "id": 2195723,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T01:50:02Z",
-            "open_issues": 108,
+            "last_commit": "2026-12-30T20:32:14Z",
+            "open_issues": 106,
             "owner": "mavlink",
             "repo": "mavlink",
-            "stars": 2484,
+            "stars": 2507,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -1907,18 +1907,19 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Collection of scripts to configure Betaflight from your TX (currently only supported in OpenTx)",
+            "description": "Collection of scripts to configure Betaflight from your TX (EdgeTX and OpenTX)",
             "homepage": null,
             "id": 79967532,
             "language": "Lua",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-09T19:20:23Z",
-            "open_issues": 8,
+            "last_commit": "2027-01-01T19:19:53Z",
+            "open_issues": 4,
             "owner": "betaflight",
             "repo": "betaflight-tx-lua-scripts",
-            "stars": 739,
+            "stars": 748,
             "topics": [
               "betaflight",
+              "edgetx",
               "frsky",
               "hacktoberfest",
               "lua-script",
@@ -1944,7 +1945,7 @@
             "open_issues": 22,
             "owner": "sparkfun",
             "repo": "OpenLog",
-            "stars": 604,
+            "stars": 603,
             "topics": [
               "data-logging",
               "sparkfun-products"
@@ -2003,7 +2004,7 @@
             "open_issues": 5,
             "owner": "teckel12",
             "repo": "LuaTelemetry",
-            "stars": 307,
+            "stars": 308,
             "topics": [
               "betaflight",
               "crossfire",
@@ -2042,10 +2043,10 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2026-08-05T17:58:08Z",
-            "open_issues": 142,
+            "open_issues": 143,
             "owner": "ArduPilot",
             "repo": "UAVLogViewer",
-            "stars": 273,
+            "stars": 274,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -2066,7 +2067,7 @@
             "open_issues": 37,
             "owner": "openXsensor",
             "repo": "openXsensor",
-            "stars": 191,
+            "stars": 192,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -2115,7 +2116,7 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2026-10-30T00:43:44Z",
-            "open_issues": 26,
+            "open_issues": 28,
             "owner": "iNavFlight",
             "repo": "blackbox-log-viewer",
             "stars": 52,
@@ -2160,7 +2161,7 @@
             "id": 139494421,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-10-26T05:03:21Z",
+            "last_commit": "2026-12-27T08:26:18Z",
             "open_issues": 2,
             "owner": "iNavFlight",
             "repo": "blackbox-tools",
@@ -2248,11 +2249,11 @@
             "id": 2567844,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T17:10:39Z",
-            "open_issues": 502,
+            "last_commit": "2027-01-02T03:23:12Z",
+            "open_issues": 401,
             "owner": "mavlink",
             "repo": "qgroundcontrol",
-            "stars": 5151,
+            "stars": 5241,
             "topics": [
               "ardupilot",
               "drone",
@@ -2314,7 +2315,7 @@
             "open_issues": 12,
             "owner": "Midgrad",
             "repo": "Dreka",
-            "stars": 64,
+            "stars": 65,
             "topics": [
               "cesium",
               "drone",
@@ -2379,7 +2380,7 @@
             "open_issues": 0,
             "owner": "ros",
             "repo": "ros",
-            "stars": 3253,
+            "stars": 3251,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -2400,7 +2401,7 @@
             "open_issues": 447,
             "owner": "dronekit",
             "repo": "dronekit-python",
-            "stars": 1957,
+            "stars": 1963,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -2448,7 +2449,7 @@
             "open_issues": 84,
             "owner": "HKUST-Aerial-Robotics",
             "repo": "Fast-Planner",
-            "stars": 3460,
+            "stars": 3491,
             "topics": [
               "aerial-robotics",
               "autonomous-navigation",
@@ -2474,7 +2475,7 @@
             "open_issues": 15,
             "owner": "mit-acl",
             "repo": "faster",
-            "stars": 1261,
+            "stars": 1272,
             "topics": [
               "autonomous-navigation",
               "drone",
@@ -2503,7 +2504,7 @@
             "open_issues": 34,
             "owner": "ZhaoJ9014",
             "repo": "Anti-UAV",
-            "stars": 900,
+            "stars": 919,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -2520,11 +2521,11 @@
             "id": 21242489,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-02T13:25:11Z",
-            "open_issues": 54,
+            "last_commit": "2026-12-28T22:21:56Z",
+            "open_issues": 57,
             "owner": "hotosm",
             "repo": "openaerialmap",
-            "stars": 310,
+            "stars": 312,
             "topics": []
           },
           "first_seen": "2026-08-28T06:56:08.245Z"
@@ -2541,8 +2542,8 @@
             "id": 199881976,
             "language": "C++",
             "license": "MPL-2.0",
-            "last_commit": "2026-12-02T17:06:08Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-30T15:16:50Z",
+            "open_issues": 6,
             "owner": "DroneDB",
             "repo": "DroneDB",
             "stars": 293,
@@ -2810,10 +2811,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-09-15T16:17:06Z",
-                "open_issues": 781,
+                "open_issues": 783,
                 "owner": "microsoft",
                 "repo": "AirSim",
-                "stars": 18655,
+                "stars": 18732,
                 "topics": [
                   "ai",
                   "airsim",
@@ -2848,11 +2849,11 @@
                 "id": 114565720,
                 "language": "C++",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-12-01T23:45:30Z",
-                "open_issues": 58,
+                "last_commit": "2027-01-01T11:47:44Z",
+                "open_issues": 64,
                 "owner": "JSBSim-Team",
                 "repo": "jsbsim",
-                "stars": 2378,
+                "stars": 2440,
                 "topics": [
                   "aerospace-engineering",
                   "aircraft",
@@ -2881,11 +2882,11 @@
                 "id": 255865265,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T01:30:13Z",
-                "open_issues": 710,
+                "last_commit": "2027-01-01T17:21:15Z",
+                "open_issues": 751,
                 "owner": "gazebosim",
                 "repo": "gz-sim",
-                "stars": 1602,
+                "stars": 1656,
                 "topics": [
                   "cpp",
                   "gazebo",
@@ -2942,11 +2943,11 @@
                 "id": 905448536,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T16:10:42Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-24T00:29:39Z",
+                "open_issues": 4,
                 "owner": "Rowlhouse",
                 "repo": "PicaSim",
-                "stars": 51,
+                "stars": 57,
                 "topics": [
                   "aeroplane",
                   "flight",
@@ -2978,11 +2979,11 @@
                 "id": 48141669,
                 "language": "C",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T08:45:35Z",
+                "last_commit": "2026-12-31T05:32:26Z",
                 "open_issues": 0,
                 "owner": "lyusupov",
                 "repo": "SoftRF",
-                "stars": 1043,
+                "stars": 1051,
                 "topics": [
                   "ads-b",
                   "aprs",
@@ -3021,10 +3022,10 @@
                 "language": "Go",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-10-29T23:10:08Z",
-                "open_issues": 51,
+                "open_issues": 52,
                 "owner": "stratux",
                 "repo": "stratux",
-                "stars": 336,
+                "stars": 341,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -3042,10 +3043,10 @@
                 "language": "C++",
                 "license": "GPL-2.0",
                 "last_commit": "2025-07-04T07:40:12Z",
-                "open_issues": 41,
+                "open_issues": 42,
                 "owner": "ArduPilot",
                 "repo": "ArduRemoteID",
-                "stars": 260,
+                "stars": 262,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -3097,7 +3098,7 @@
                 "open_issues": 4,
                 "owner": "OlivierC-FR",
                 "repo": "ESP32-INAV-Radar",
-                "stars": 98,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -3151,7 +3152,7 @@
                 "open_issues": 21,
                 "owner": "RUB-SysSec",
                 "repo": "DroneSecurity",
-                "stars": 1339,
+                "stars": 1355,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -3172,7 +3173,7 @@
                 "open_issues": 2,
                 "owner": "jjshoots",
                 "repo": "RemoteIDSpoofer",
-                "stars": 577,
+                "stars": 578,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -3193,7 +3194,7 @@
                 "open_issues": 18,
                 "owner": "kitoweeknd",
                 "repo": "RFUAV",
-                "stars": 468,
+                "stars": 478,
                 "topics": [
                   "cnn-classification",
                   "deep-learning",
@@ -3223,7 +3224,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-04T19:36:49Z",
-                "open_issues": 10,
+                "open_issues": 6,
                 "owner": "cyber-defence-campus",
                 "repo": "RemoteIDReceiver",
                 "stars": 321,
@@ -3297,11 +3298,11 @@
                 "id": 166819873,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T10:20:33Z",
-                "open_issues": 73,
+                "last_commit": "2026-12-31T07:30:02Z",
+                "open_issues": 69,
                 "owner": "RotorHazard",
                 "repo": "RotorHazard",
-                "stars": 274,
+                "stars": 278,
                 "topics": []
               },
               "first_seen": "2026-08-28T06:56:08.245Z"
@@ -3384,7 +3385,7 @@
                 "open_issues": 5,
                 "owner": "rahulsarchive",
                 "repo": "4AxisFoamCutter",
-                "stars": 106,
+                "stars": 107,
                 "topics": [
                   "4axis",
                   "arduino-mega",
@@ -3409,7 +3410,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T18:13:09.722Z",
+    "last_updated": "2027-01-02T03:28:10.578Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of free software and hardware to build remote controlled copters and planes",
@@ -3418,10 +3419,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-03-06T11:49:48Z",
-      "open_issues": 5,
+      "open_issues": 8,
       "owner": "Matthias84",
       "repo": "awesome-flying-fpv",
-      "stars": 734,
+      "stars": 748,
       "topics": [
         "aerial",
         "airplanes",
